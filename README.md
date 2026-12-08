@@ -10,7 +10,7 @@
 ## Sobre mim
 
 Formado em Análise e Desenvolvimento de Sistemas pela Universidade Estácio Brasília unidade Taguatinga-Sul (2024), pós-graduado em Desenvolvimento Full Stack 
-pela Universidade Pontifícia de Minas Gerais (2026), atualmente atuando como programador backend PHP. Estudando engenharia de I.A aplicada (pós-graduação em andamento).
+pela Universidade Pontifícia de Minas Gerais (2026), atualmente atuando como programador back-end PHP e estudando engenharia de I.A aplicada (pós-graduação em andamento).
 
 Buscando aprofundar meus conhecimentos em arquitetura de sistemas e desenvolvimento full-stack.
 
